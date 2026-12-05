@@ -4,8 +4,8 @@ A rules-accurate simulator of the deck-building game Balatro, built as a researc
 environment for AI agents: reinforcement learning, LLM agents and search.
 
 > **v2 is under active development.** The design, decisions and roadmap are in
-> [docs/REFACTOR_PLAN.md](docs/REFACTOR_PLAN.md). The previous implementation is
-> preserved at tag [`v1-legacy`](../../tree/v1-legacy).
+> [docs/REFACTOR_PLAN.md](docs/REFACTOR_PLAN.md). To learn about v1, read the
+> [v1 project report](project_report_for_v1.pdf).
 
 ## Goals
 
